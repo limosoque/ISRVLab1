@@ -1,0 +1,22 @@
+Language: Cpp
+BasedOnStyle: Microsoft
+IndentWidth: 4
+UseTab: Never
+TabWidth: 4
+BreakBeforeBraces: Allman
+ColumnLimit: 120
+AccessModifierOffset: -4
+SortIncludes: false
+AllowShortBlocksOnASingleLine: Never
+AlignAfterOpenBracket: Align
+AllowShortFunctionsOnASingleLine: Inline
+PointerAlignment: Left
+AllowShortIfStatementsOnASingleLine: Never
+SpacesBeforeTrailingComments: 2
+AllowShortCaseLabelsOnASingleLine: false
+IndentCaseLabels: true
+AlwaysBreakTemplateDeclarations: Yes
+AlignEscapedNewlines: Left
+SpaceBeforeParens: ControlStatements 
+AllowAllArgumentsOnNextLine : false
+BinPackArguments: false
